@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beranda - Warung Makan Nusantara</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        cream: '#FAF6F0',
+                        'cream-card': '#FBF8F3',
+                        'cream-bar': '#F6EFE6',
+                        'cream-border': '#EAE0D2',
+                        brown: '#8D4925',
+                        'brown-dark': '#733A1C',
+                        terracotta: '#C85A17',
+                        'terracotta-hover': '#B04D12',
+                        ink: '#231F20',
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'Georgia', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #FAF6F0;
+            color: #231F20;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col justify-between antialiased selection:bg-terracotta selection:text-white">
+
+    <header class="sticky top-0 z-40 bg-brown text-white shadow-sm">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 sm:h-20">
+                <a href="index.html" class="flex items-center gap-3 group">
+                    <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-terracotta flex items-center justify-center text-white shadow-xs group-hover:scale-105 transition-transform">
+                        <i class="fa-solid fa-bowl-rice text-base sm:text-lg"></i>
+                    </div>
+                    <span class="font-serif text-lg sm:text-2xl font-bold tracking-tight text-white">Warung Makan Nusantara</span>
+                </a>
+
+                <nav class="hidden md:flex items-center space-x-8 text-sm font-medium">
+                    <a href="index.html" class="text-amber-300 font-semibold border-b-2 border-amber-300 pb-1">Beranda</a>
+                    <a href="menu.html" class="text-white/95 hover:text-amber-200 transition-colors">Daftar Menu</a>
+                    <a href="tentang.html" class="text-white/95 hover:text-amber-200 transition-colors">Tentang Kami</a>
+                </nav>
+
+                <button id="mobile-menu-btn" type="button" aria-label="Buka Menu" class="md:hidden p-2 rounded-lg bg-brown-dark text-white hover:bg-terracotta transition-colors">
+                    <i class="fa-solid fa-bars text-lg"></i>
+                </button>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden bg-brown-dark px-4 pt-2 pb-4 space-y-1 border-t border-white/10">
+            <a href="index.html" class="block px-3 py-2 rounded-lg text-sm font-semibold bg-brown text-amber-300">Beranda</a>
+            <a href="menu.html" class="block px-3 py-2 rounded-lg text-sm font-medium text-white hover:bg-brown">Daftar Menu</a>
+            <a href="tentang.html" class="block px-3 py-2 rounded-lg text-sm font-medium text-white hover:bg-brown">Tentang Kami</a>
+        </div>
+    </header>
+
+    <main class="flex-1 flex items-center bg-cream">
+        <section class="w-full max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 lg:py-20">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+                <!-- Kolom Teks Kiri -->
+                <div class="lg:col-span-6 space-y-5">
+                    <h1 class="font-serif text-4xl sm:text-5xl font-extrabold text-ink leading-[1.15] tracking-tight">
+                        Cita Rasa Kuliner Tradisional Indonesia
+                    </h1>
+                    <p class="text-stone-600 text-sm sm:text-base leading-relaxed max-w-lg">
+                        Menyajikan beragam hidangan dan jajanan khas nusantara dengan resep warisan dan bahan pilihan berkualitas.
+                    </p>
+
+                    <div class="flex flex-wrap items-center gap-3.5 pt-2">
+                        <a href="menu.html" class="inline-flex items-center justify-center gap-2 bg-terracotta hover:bg-terracotta-hover text-white font-semibold text-sm px-6 py-3.5 rounded-xl shadow-xs transition-all">
+                            <span>Lihat Menu Favorit</span>
+                            <i class="fa-solid fa-arrow-right text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Kolom Gambar Kanan -->
+                <div class="lg:col-span-6">
+                    <div class="rounded-2xl overflow-hidden shadow-md border border-cream-border bg-stone-900 aspect-[16/10]">
+                        <img
+                            src="image/gambar slide 1.jpg.jpg"
+                            alt="Sajian Lengkap Kuliner Tradisional Nusantara"
+                            class="w-full h-full object-cover"
+                            onerror="this.onerror=null; this.src='https://placehold.co/800x500/8D4925/FAF6F0?text=Kuliner+Tradisional+Nusantara';"
+                        >
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-brown text-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="flex flex-col md:flex-row justify-between gap-8 pb-8 border-b border-white/15">
+                <div class="space-y-4 max-w-md">
+                    <div class="flex items-center gap-3">
+                        <div class="w-9 h-9 rounded-xl bg-terracotta flex items-center justify-center text-white">
+                            <i class="fa-solid fa-bowl-rice text-base"></i>
+                        </div>
+                        <span class="font-serif text-xl font-bold text-white">Warung Makan Nusantara</span>
+                    </div>
+                    <p class="text-xs sm:text-sm text-white/85 leading-relaxed">
+                        Menghadirkan kelezatan hidangan dan jajanan tradisional Nusantara yang autentik, higienis, dan penuh kehangatan tradisi.
+                    </p>
+
+                    <div class="bg-[#E6D5C8] text-ink rounded-xl p-4 max-w-xs space-y-1.5 shadow-xs">
+                        <span class="text-[11px] font-bold uppercase tracking-wider text-terracotta block">KONTAK KAMI</span>
+                        <div class="flex items-center gap-2 text-xs text-stone-800">
+                            <i class="fa-solid fa-phone text-brown w-3.5"></i>
+                            <span>(0271) 555-0198</span>
+                        </div>
+                        <div class="flex items-center gap-2 text-xs text-stone-800">
+                            <i class="fa-solid fa-envelope text-brown w-3.5"></i>
+                            <span>halo@warungnusantara.id</span>
+                        </div>
+                        <div class="flex items-center gap-2 text-xs text-stone-800">
+                            <i class="fa-solid fa-location-dot text-brown w-3.5"></i>
+                            <span>Jl. Slamet Riyadi No. 120, Surakarta</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="md:text-right space-y-2.5">
+                    <h4 class="font-serif font-bold text-base text-amber-300">Navigasi Halaman</h4>
+                    <ul class="space-y-2 text-xs sm:text-sm text-white/90">
+                        <li><a href="index.html" class="hover:text-amber-200 transition-colors">Beranda</a></li>
+                        <li><a href="menu.html" class="hover:text-amber-200 transition-colors">Daftar Menu</a></li>
+                        <li><a href="tentang.html" class="hover:text-amber-200 transition-colors">Tentang Kami</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-white/80 gap-2">
+                <p>© 2026 Warung Nusantara. Seluruh Hak Cipta Dilindungi.</p>
+                <p>Cita Rasa Asli Indonesia</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const mobileBtn = document.getElementById("mobile-menu-btn");
+        const mobileMenu = document.getElementById("mobile-menu");
+        mobileBtn.addEventListener("click", () => mobileMenu.classList.toggle("hidden"));
+    </script>
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 - Warung Makan Nusantara</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        cream: '#FAF6F0',
+                        brown: '#8D4925',
+                        terracotta: '#C85A17',
+                        'terracotta-hover': '#B04D12',
+                        ink: '#231F20',
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'Georgia', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #FAF6F0;
+            color: #231F20;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col justify-between bg-cream antialiased selection:bg-terracotta selection:text-white">
+
+    <!-- Header -->
+    <header class="bg-brown text-white">
+        <div class="max-w-6xl mx-auto px-6 sm:px-10 h-16 sm:h-20 flex items-center justify-between">
+            <a href="index.html" class="flex items-center gap-3">
+                <div class="w-8 h-8 rounded-lg bg-terracotta flex items-center justify-center text-white">
+                    <i class="fa-solid fa-bowl-rice text-sm"></i>
+                </div>
+                <span class="font-serif text-lg sm:text-xl font-bold text-white">Warung Makan Nusantara</span>
+            </a>
+
+            <nav class="hidden md:flex items-center space-x-8 text-xs sm:text-sm text-white/95">
+                <a href="index.html" class="hover:text-amber-200 transition-colors">Beranda</a>
+                <a href="menu.html" class="hover:text-amber-200 transition-colors">Daftar Menu</a>
+                <a href="tentang.html" class="hover:text-amber-200 transition-colors">Tentang Kami</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Konten Utama 404 -->
+    <main class="flex-1 flex items-center justify-center px-6 py-16 text-center">
+        <div class="max-w-md w-full space-y-4">
+            <p class="font-serif text-4xl sm:text-5xl font-extrabold text-terracotta leading-none">
+                404
+            </p>
+            <h1 class="font-serif text-2xl sm:text-3xl font-extrabold text-ink leading-snug">
+                Waduh, Hidangan atau Halaman<br>Tidak Tersedia
+            </h1>
+            <p class="text-xs sm:text-sm text-stone-500 leading-relaxed max-w-xs mx-auto">
+                Maaf, halaman yang Anda tuju mungkin sudah dipindahkan, dihapus, atau alamat tautan yang diketik salah.
+            </p>
+            <div class="pt-2">
+                <a href="index.html" class="inline-flex items-center justify-center bg-terracotta hover:bg-terracotta-hover text-white text-xs sm:text-sm font-semibold px-5 py-2.5 rounded-lg transition-colors">
+                    Kembali ke Beranda
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-brown text-white">
+        <div class="max-w-6xl mx-auto px-6 sm:px-10 py-4 flex flex-col sm:flex-row items-center justify-between text-[11px] sm:text-xs text-white/85 gap-2">
+            <p>© 2026 Warung Nusantara. Seluruh Hak Cipta Dilindungi.</p>
+            <p>Cita Rasa Asli Indonesia</p>
+        </div>
+    </footer>
+
+</body>
+</html>
